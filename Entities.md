@@ -15,10 +15,14 @@ In the application, you can create the following user _types_:
   
   
 There is one other user _type_ that can be created from outside the app:
-- **owner**
-  - has admin rights to all the camps
+- **camp owner**
+  - can login in the app
   - may give admin rights to volunteers
   - can add/remove camps
+  - [?] generally only has read writes and _cannot_
+    - be found in camps/messenger/...
+    - post in a camp/have access to messenger/...
+
 
 Besides a _type_, a user can have additional _roles_:
 - **camp admin**
