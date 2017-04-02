@@ -4,6 +4,7 @@ So far, we have 2 entities:
 - users
 - camps
   
+### Users
   
 In the application, you can create the following user _types_:
 - **volunteer**
@@ -30,3 +31,5 @@ Besides a _type_, a user can have additional _roles_:
   - 1:1 relation with a camp; a user can be camp admin for several camps; a camp can have several admins
   - can edit details about associated camps
   - can add/remove refugees/asylum seekers from a camp
+
+### Camps
