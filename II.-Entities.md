@@ -72,11 +72,13 @@ volunteers => {
 }
 ```
 
-## Camps
+## Camps & Locations
 
 ### Types
 
 There is only one camp type, has location data and a list of users affiliated with it.
+
+We also keep a table of countries and a list of known cities per country (just the cities that have camps for now).
 
 ### Database structure
 
@@ -84,21 +86,33 @@ There is only one camp type, has location data and a list of users affiliated wi
 camps => {
   'camp_id_1' => {
     string id,
-    string name,
+    string name : 'Camp 1',
     Set<string> admins => {'user_id_1', 'user_id_2', ...},
-    Map location => {
-      double latitude,
-      double longitude,
-      // TODO string city_id,
-      string city_name,
-      string country_name,
-      string address,
-    },
+    string location : 'location_id_1',
     Set<string> campers => {'user_id_1', 'user_id_2', ...},
   },
-  'camp_id_2',
+  'camp_id_2' => ...,
   ...
 }
 
-// TODO cities
+// TODO locations => {
+  'location_id_1' => {
+      string id,
+      string name : 'Vama Veche',
+      double latitude : 43.7529244,
+      double longitude : 28.57254869999997,
+      bool is_camp : false,
+      bool is_city : true,
+      string country_name : 'Romania',
+      string address : 'nu vad bine',
+  }
+}
+
+// TODO countries => {
+  'country_1' => {
+    Set<string> locations : {'location_id_1', 'location_id_2', ...}
+  },
+  'country_2',
+  ...
+}
 ```
