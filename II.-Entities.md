@@ -44,25 +44,33 @@ users => {
 }
 
 owners => {
-  'user_id_1',
+  'user_id_1' => {
+     string name,
+   },
   'user_id_2',
   ...
 }
 
 refugees => {
-  'user_id_1',
+  'user_id_1' => {
+     string name,
+   },
   'user_id_2',
   ...
 }
 
 asylum_seekers => {
-  'user_id_1',
+  'user_id_1' => {
+     string name,
+   },
   'user_id_2',
   ...
 }
 
 volunteers => {
-  'user_id_1',
+  'user_id_1' => {
+     string name,
+   },
   'user_id_2',
   ...
 }
@@ -124,9 +132,10 @@ There are several types of posts:
 ## 4. Tags
 
 `// TODO`
-These are all tags associated to a user / post
+These are all tags associated to a user / post. Any user / post can have any tag.
+
 
 ## 5. Chats
 
 `// TODO`
-These are all the inter-user chats
+These are all the inter-user chats.
