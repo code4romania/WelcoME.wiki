@@ -2,7 +2,7 @@
   
 ### Types 
 
-In the application, you can create the following user _types_:
+In the app, you can create the following user _types_:
 - **volunteer**
   - can be associated with several camps
 - **refugee**
