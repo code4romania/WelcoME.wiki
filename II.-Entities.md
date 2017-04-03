@@ -104,7 +104,7 @@ camps => {
       bool is_camp : false,
       bool is_city : true,
       string country_name : 'Romania',
-      string address : 'nu vad bine',
+      string address : 'nu vad prea bine',
   }
 }
 
