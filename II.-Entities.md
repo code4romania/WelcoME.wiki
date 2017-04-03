@@ -1,11 +1,13 @@
-## Entities
+# Entities
 
 So far, we have 2 entities:
 - users
 - camps
   
-### Users
+## Users
   
+### Types 
+
 In the application, you can create the following user _types_:
 - **volunteer**
   - can be associated with several camps
@@ -16,7 +18,7 @@ In the application, you can create the following user _types_:
   
   
 There is one other user _type_ that can be created from outside the app:
-- **camp owner**
+- **owner**
   - can login in the app
   - may give admin rights to volunteers
   - can add/remove camps
@@ -32,4 +34,44 @@ Besides a _type_, a user can have additional _roles_:
   - can edit details about associated camps
   - can add/remove refugees/asylum seekers from a camp
 
-### Camps
+### Database structure
+
+```
+**users** => {
+  <user_id_1> => {
+    string **id**,
+    enum **type** : {'refugee', 'asylum_seeker', 'volunteer', 'owner'},
+    map<string, string> **roles** : {'camp_admin' => 'camp_1_id', 'camp_admin' => 'camp_2_id', ...},
+    set<string> **camps** : {'camp_1_id' => true, ...},
+    << all other user data: name/surname/all of it>>
+  },
+  <user_id_2> => ...
+  ...
+}
+
+**owners** => {
+  <user_id_1>,
+  <user_id_2>,
+  ...
+}
+
+**refugees** => {
+  <user_id_1>,
+  <user_id_2>,
+  ...
+}
+
+**asylum_seekers** => {
+  <user_id_1>,
+  <user_id_2>,
+  ...
+}
+
+**volunteers** => {
+  <user_id_1>,
+  <user_id_2>,
+  ...
+}
+```
+
+## Camps
