@@ -115,7 +115,9 @@ camps => {
       bool is_city : true,
       string country_name : 'Romania',
       string address : 'nu vad prea bine',
-  }
+  },
+  'location_id_2',
+   ...
 }
 
 // [TODO] countries => {
