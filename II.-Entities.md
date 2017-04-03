@@ -43,7 +43,7 @@ users => {
     Set<string> camps : {'camp_1_id', ...},
     << all other user data: name/surname/all of it>>
   },
-  'user_id_2' => ...
+  'user_id_2',
   ...
 }
 
@@ -91,7 +91,7 @@ camps => {
     string location : 'location_id_1',
     Set<string> campers => {'user_id_1', 'user_id_2', ...},
   },
-  'camp_id_2' => ...,
+  'camp_id_2',
   ...
 }
 
