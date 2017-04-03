@@ -23,7 +23,7 @@ Possible flows:
 2. The user has created an account, but is incomplete (auth state 2)
    * If the user goes to `Sign In`, picking any form of auth leads to step 2, `Profile`, with some indication that the profile is incomplete.
    * If the user goes to `Sign Up`, same story, with slightly different message 
-   * Again, breaking the `Profile` step before it's completed keeps the record in (auth state 2)
+   * Again, breaking the `Profile` step before it's completed keeps the record around (auth state 2)
 
 3. The user has a good account (auth state 3)
    * Going to `Sign In` and picking any form authenticates the user. Is not followed by `Profile`.
