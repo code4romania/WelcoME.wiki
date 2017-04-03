@@ -1,7 +1,6 @@
-## Intro
-
 We are live at: [WelcoME](welcome-1f483.firebaseapp.com)
 
+## Intro
 
 What this is all about: [WelcoME Story]( https://docs.google.com/presentation/d/176xbQ17KHBWDbA8ijJamiTnwOXWl-diWj1AfomjmHJI/edit#slide=id.p8)
 
