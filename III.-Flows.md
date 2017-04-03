@@ -9,7 +9,7 @@ Authentication flow is divided in 2 sections:
 1. `Sign In` / `Sign Up`
 2. `Profile` 
 
-`Sign In` and `Sign Up` have different pages, but both have authentication with email, fb or google. The landing page only has this section when the user is logged out. 
+`Sign In` and `Sign Up` have different pages, but both have authentication with email, fb or google. The landing page has this section only when the user is logged out. 
 
 `Profile` contains the user type selection (refugee / asylum seeker / volunteer), followed by profile creation (personal details, only a few are required). These components are part of the same stepper. This section is accessible during authentication when the user is in state 2 (profile exists, but not enough data).
 
