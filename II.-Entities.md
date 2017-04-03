@@ -37,7 +37,9 @@ users => {
     Enum type : {'refugee' / 'asylum_seeker' / 'volunteer' / 'owner'},
     Set<string> camp_admin : {'camp_1_id', 'camp_2_id', ...},
     Set<string> camps : {'camp_1_id', ...},
-    << all other user data: name/surname/all of it>>
+    string first_name,
+    string last_name,
+    << all other user data >>
   },
   'user_id_2',
   ...
@@ -45,32 +47,36 @@ users => {
 
 owners => {
   'user_id_1' => {
-     string name,
-   },
+    string first_name,
+    string last_name,
+  },
   'user_id_2',
   ...
 }
 
 refugees => {
   'user_id_1' => {
-     string name,
-   },
+    string first_name,
+    string last_name,
+  },
   'user_id_2',
   ...
 }
 
 asylum_seekers => {
   'user_id_1' => {
-     string name,
-   },
+    string first_name,
+    string last_name,
+  },
   'user_id_2',
   ...
 }
 
 volunteers => {
   'user_id_1' => {
-     string name,
-   },
+    string first_name,
+    string last_name,
+  },
   'user_id_2',
   ...
 }
