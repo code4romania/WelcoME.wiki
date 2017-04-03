@@ -1,5 +1,3 @@
-# Entities
-
 So far, we have 2 entities:
 - users
 - camps
@@ -39,10 +37,10 @@ Besides a _type_, a user can have additional _roles_:
 ```
 **users** => {
   <user_id_1> => {
-    string **id**,
-    enum **type** : {'refugee', 'asylum_seeker', 'volunteer', 'owner'},
-    map<string, string> **roles** : {'camp_admin' => 'camp_1_id', 'camp_admin' => 'camp_2_id', ...},
-    set<string> **camps** : {'camp_1_id' => true, ...},
+    string id,
+    enum type : {'refugee', 'asylum_seeker', 'volunteer', 'owner'},
+    map<string, string> roles : {'camp_admin' => 'camp_1_id', 'camp_admin' => 'camp_2_id', ...},
+    set<string> camps : {'camp_1_id', ...},
     << all other user data: name/surname/all of it>>
   },
   <user_id_2> => ...
@@ -75,3 +73,30 @@ Besides a _type_, a user can have additional _roles_:
 ```
 
 ## Camps
+
+### Types
+
+There is only one camp type, has location data and a list of users affiliated with it.
+
+### Database structure
+
+```
+camps => {
+  <camp_id_1> => {
+    string id,
+    string name,
+    set<string> admins => {'user_id_1', 'user_id_2', ...},
+    map location => {
+      double latitude,
+      double longitude,
+      // TODO string city_id,
+      string city_name,
+      string country_name,
+      string address,
+    },
+    set<string> campers => {'user_id_1', 'user_id_2', ...},
+  }
+}
+
+// TODO cities
+```
