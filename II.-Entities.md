@@ -2,7 +2,7 @@ So far, we have 2 entities:
 - users
 - camps
   
-## Users
+## 1. Users
   
 ### Types 
 
@@ -72,7 +72,7 @@ volunteers => {
 }
 ```
 
-## Camps & Locations
+## 2. Camps & Locations
 
 ### Types
 
@@ -117,8 +117,20 @@ camps => {
 }
 ```
 
-## [TODO] Posts
+## 3. Posts
 
-## [TODO] Tags
+`// TODO`
+There are several types of posts:
+- text post
+- event post
+- comment to post
 
-## [TODO] Chats
+## 4. Tags
+
+`// TODO`
+These are all tags associated to a user / post
+
+## 5. Chats
+
+`// TODO`
+These are all the inter-user chats
