@@ -95,7 +95,7 @@ camps => {
   ...
 }
 
-// TODO locations => {
+// [TODO] locations => {
   'location_id_1' => {
       string id,
       string name : 'Vama Veche',
@@ -108,7 +108,7 @@ camps => {
   }
 }
 
-// TODO countries => {
+// [TODO] countries => {
   'country_1' => {
     Set<string> locations : {'location_id_1', 'location_id_2', ...}
   },
@@ -117,8 +117,8 @@ camps => {
 }
 ```
 
-## TODO: Posts
+## [TODO] Posts
 
-## TODO: Tags
+## [TODO] Tags
 
-## TODO: Chats
+## [TODO] Chats
