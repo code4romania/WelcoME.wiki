@@ -34,8 +34,8 @@ Besides a _type_, a user can have additional _roles_:
 users => {
   'user_id_1' => {
     string id,
-    Enum type : {'refugee', 'asylum_seeker', 'volunteer', 'owner'},
-    Map<string, string> roles : {'camp_admin' => 'camp_1_id', 'camp_admin' => 'camp_2_id', ...},
+    Enum type : {'refugee' / 'asylum_seeker' / 'volunteer' / 'owner'},
+    Set<string> camp_admin : {'camp_1_id', 'camp_2_id', ...},
     Set<string> camps : {'camp_1_id', ...},
     << all other user data: name/surname/all of it>>
   },
