@@ -101,7 +101,7 @@ camps => {
       string name : 'Vama Veche',
       double latitude : 43.7529244,
       double longitude : 28.57254869999997,
-      bool is_camp : false,
+      bool is_camp : true,
       bool is_city : true,
       string country_name : 'Romania',
       string address : 'nu vad prea bine',
