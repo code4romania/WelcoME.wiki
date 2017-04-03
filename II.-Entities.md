@@ -105,6 +105,12 @@ camps => {
   ...
 }
 
+camp_admins => {
+  'camp_id_1' => {'user_id_1', 'user_id_2', ...},
+  'camp_id_1' => {'user_id_1', 'user_id_2', ...},
+   ... 
+}
+
 // [TODO] locations => {
   'location_id_1' => {
       string id,
