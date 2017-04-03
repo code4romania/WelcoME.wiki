@@ -1,7 +1,3 @@
-So far, we have 2 entities:
-- users
-- camps
-  
 ## 1. Users
   
 ### Types 
