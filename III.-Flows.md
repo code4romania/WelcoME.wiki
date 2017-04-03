@@ -27,4 +27,4 @@ Possible flows:
 
 3. The user has a good account (auth state 3)
    * Going to `Sign In` and picking any form authenticates the user. Doesn't go to `Profile`
-   * Going to `Sign Up` and picking Fb also authenticates the user. Putting the email/pass gives a notification that a user already exists
+   * Going to `Sign Up` and picking Fb also authenticates the user. Going for email/pass gives a notification that a user already exists
