@@ -18,7 +18,7 @@ Possible flows:
    * If the user goes to `Sign Up`, picking any form of auth leads to step 2, `Profile`. This also creates a database record for the user (auth state 2)
    * Going to `Sign In` and choosing Fb also leads to `Profile` and creates a database record (auth state 2)
    * Completing `Profile` closes the flow (auth state 3)
-   * Breaking `Profile` at any point keeps the incomplete database record (auth state 2)
+   * Breaking `Profile` at any point (not submitting the form with all the required fields) keeps the incomplete database record (auth state 2)
 
 2. The user has created an account, but is incomplete (auth state 2)
    * If the user goes to `Sign In`, picking any form of auth leads to step 2, `Profile`, with some indication that the profile is incomplete.
