@@ -96,7 +96,7 @@ camps => {
     },
     Set<string> campers => {'user_id_1', 'user_id_2', ...},
   },
-  'user_id_2',
+  'camp_id_2',
   ...
 }
 
