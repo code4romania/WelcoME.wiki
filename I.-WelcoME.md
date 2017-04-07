@@ -8,4 +8,4 @@ MVP features as decided long ago - [features](https://docs.google.com/document/d
 
 ## App Overview
 
-Sign-in/up flow: [new mocks](https://drive.google.com/drive/folders/0B-7njI0WHx32QnJHV0lJZ2RQb1U)
+Sign-in/up flow: [new awesome mocks](https://drive.google.com/drive/folders/0B-7njI0WHx32QnJHV0lJZ2RQb1U)
