@@ -34,6 +34,7 @@ Besides a _type_, a user can have additional _roles_:
 users => {
   'user_id_1' => {
     string id,
+    bool pendingProfile, // if a profile exists for the current email/fb, but it hasn't been completed
     Enum type : {'refugee' / 'asylum_seeker' / 'volunteer' / 'owner'},
     Set<string> camp_admin : {'camp_1_id', 'camp_2_id', ...},
     Set<string> camps : {'camp_1_id', ...},
@@ -55,30 +56,33 @@ owners => {
 }
 
 refugees => {
-  'user_id_1' => {
-    string first_name,
-    string last_name,
-  },
-  'user_id_2',
-  ...
+  'camp_id_1' => {
+    'user_id_1' => true,
+    'user_id_2' => true,
+    ...
+  }, 
+  'camp_id_2' => ...,
+   ...
 }
 
 asylum_seekers => {
-  'user_id_1' => {
-    string first_name,
-    string last_name,
-  },
-  'user_id_2',
-  ...
+  'camp_id_1' => {
+    'user_id_1' => true,
+    'user_id_2' => true,
+    ...
+  }, 
+  'camp_id_2' => ...,
+   ...
 }
 
 volunteers => {
-  'user_id_1' => {
-    string first_name,
-    string last_name,
-  },
-  'user_id_2',
-  ...
+  'camp_id_1' => {
+    'user_id_1' => true,
+    'user_id_2' => true,
+    ...
+  }, 
+  'camp_id_2' => ...,
+   ...
 }
 ```
 
